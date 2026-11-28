@@ -1,6 +1,9 @@
-venv/
-*.pyc
+﻿venv/
 __pycache__/
-.vscode/
-db.sqlite3
-.DS_Store
+*.sqlite3
+.env
+*.log
+*.bak
+*.bak_permisos
+mascotas/
+petcare/settings.py
